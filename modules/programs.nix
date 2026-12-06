@@ -10,11 +10,5 @@
 }:
 
 {
-  programs.niri.enable = true;
-  programs.dms-shell = {
-    enable = true;
-    package = pkgs-unstable.dux-shell;
-  };
-  programs.foot.enable = true;
   programs.fish.enable = true;
 }

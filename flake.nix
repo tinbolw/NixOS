@@ -26,6 +26,7 @@
           modules = [
             ./hosts/nixos/nixos-vm/configuration.nix
             ./modules
+            ./modules/graphical
           ];
         };
         nixos = nixpkgs.lib.nixosSystem {
@@ -34,6 +35,7 @@
           modules = [
             ./hosts/nixos/nixos/configuration.nix
             ./modules
+            ./modules/graphical
           ];
         };
       };

@@ -6,10 +6,6 @@
   environment.systemPackages = with pkgs; [
     vim
     git
-    # for niri
-    xwayland-satellite
-    firefox
-    nautilus
     nixfmt-tree
   ];
 }
